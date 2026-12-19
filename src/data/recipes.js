@@ -1,0 +1,58 @@
+export const initialRecipes = [
+  {
+    id: 'nasi-goreng',
+    name: 'Nasi Goreng Kampung',
+    category: 'Indonesia',
+    minutes: 20,
+    ingredients: '2 piring nasi dingin\n2 butir telur\n3 siung bawang merah\n1 sdm kecap manis',
+    instructions: 'Iris lalu tumis bawang sampai harum.\nMasukkan telur dan orak-arik.\nTambahkan nasi dan kecap, lalu aduk sampai rata.',
+    favorite: true,
+  },
+  {
+    id: 'pasta-tomat',
+    name: 'Pasta Tomat & Basil',
+    category: 'Italia',
+    minutes: 30,
+    ingredients: '200 g pasta\n3 buah tomat\n2 siung bawang putih\n1 genggam daun basil',
+    instructions: 'Rebus pasta mengikuti petunjuk kemasan.\nTumis bawang dan tomat sampai menjadi saus.\nAduk pasta dengan saus dan taburi basil.',
+    favorite: false,
+  },
+  {
+    id: 'soto-ayam',
+    name: 'Soto Ayam Kuning',
+    category: 'Indonesia',
+    minutes: 45,
+    ingredients: '300 g ayam\n1 batang serai\n1 ruas kunyit\n1 liter air',
+    instructions: 'Rebus ayam dengan serai sampai matang.\nHaluskan kunyit, tumis, lalu masukkan ke kaldu.\nSuwir ayam dan sajikan dengan kuah.',
+    favorite: true,
+  },
+  {
+    id: 'gyoza-sayur',
+    name: 'Gyoza Sayur',
+    category: 'Asia Timur',
+    minutes: 35,
+    ingredients: '12 lembar kulit gyoza\n150 g kol\n1 buah wortel\n1 sdm kecap asin',
+    instructions: 'Cincang kol dan wortel, lalu campur dengan kecap asin.\nIsi setiap kulit dan lipat tepinya.\nPanggang bagian bawah sebentar, tambahkan sedikit air, lalu tutup sampai matang.',
+    favorite: false,
+  },
+  {
+    id: 'bruschetta-tomat',
+    name: 'Bruschetta Tomat',
+    category: 'Italia',
+    minutes: 15,
+    ingredients: '4 potong baguette\n2 buah tomat\n1 sdm minyak zaitun\nDaun basil secukupnya',
+    instructions: 'Panggang roti sampai renyah.\nDadu tomat dan campur dengan basil serta minyak.\nLetakkan campuran tomat di atas roti.',
+    favorite: false,
+  },
+  {
+    id: 'tahu-kecap',
+    name: 'Tahu Kecap Pedas',
+    category: 'Indonesia',
+    minutes: 25,
+    ingredients: '4 buah tahu\n2 sdm kecap manis\n2 siung bawang putih\n2 buah cabai merah',
+    instructions: 'Potong dan goreng tahu sampai keemasan.\nTumis bawang dan cabai.\nAduk tahu dengan tumisan dan kecap hingga meresap.',
+    favorite: false,
+  },
+];
+
+export const recipeCategories = ['Indonesia', 'Italia', 'Asia Timur', 'Lainnya'];
